@@ -1,0 +1,23 @@
+#EXTM3U
+#EXTINF:-1 tvg-id="Noticias" tvg-name="Canal 26" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c5/Canal_26_logo_%282022%29.svg" group-title="Noticias",Canal 26
+https://stream-gtlc.telecentro.net.ar/hls/canal26hls/main.m3u8
+#EXTINF:-1 tvg-id="Infantiles" tvg-name="Disney Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/ff/2024_Disney_Channel_text_logo.svg/250px-2024_Disney_Channel_text_logo.svg.png" group-title="Infantiles",Disney Channel
+http://201.230.121.186:8000/play/a0fb/index.m3u8
+#EXTINF:-1 tvg-id="Deportes" tvg-name="TYC Sports" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/5/5e/TyCSp.png" group-title="Deportes",TYC Sports
+https://live-04-11-tyc24.vodgc.net/tyc24/index_tyc24_1080.m3u8
+#EXTINF:-1 tvg-id="Noticias" tvg-name="Multivision Federal" tvg-logo="https://play-lh.googleusercontent.com/4KefEkBSbET6Imw1iLMrMd70mG4LP_5b6faSohDm6eKUipnx_ApRrQXAPMaLguA0eoI=w240-h480-rw" group-title="Noticias",Multivision Federal
+https://panel.host-live.com:19360/8250/8250.m3u8?PlaylistM3UCL
+#EXTINF:-1 tvg-id="Noticias Internacional" tvg-name="RT en español" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a0/Russia-today-logo.svg/250px-Russia-today-logo.svg.png" group-title="Noticias Internacional",RT en español
+https://cloud.odysee.live/content/9f638b94d11d879726ae55dd5a0923621b96a45b/master.m3u8
+#EXTINF:-1 tvg-id="Noticias" tvg-name="Net TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a5/Net_TV_logo.png/960px-Net_TV_logo.png" group-title="Noticias",Net TV
+https://unlimited1-us.dps.live/nettv/nettv.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Noticias Internacional" tvg-name="DW Español" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Deutsche_Welle_symbol_2012.svg/250px-Deutsche_Welle_symbol_2012.svg.png" group-title="Noticias Internacional",DW Español
+https://dwamdstream104.akamaized.net/hls/live/2015530/dwstream104/index.m3u8
+#EXTINF:-1 tvg-id="Enlace" tvg-name="Enlace" tvg-logo="https://d1yjjnpx0p53s8.cloudfront.net/styles/logo-thumbnail/s3/032011/untitled-1_292.png?itok=Cnxidxgg" group-title="Enlace",Enlace
+https://livecdn.enlace.plus/enlace/smil:enlace-hd.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Peru" tvg-name="Latina Peru" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/6d/Latina_Television_-_Logotipo.png/960px-Latina_Television_-_Logotipo.png?20241119020154" group-title="Peru",Latina Peru
+https://redirector.rudo.video/hls-video/plus226/latina2/latina2.smil/playlist.m3u8
+#EXTINF:-1 tvg-id="Noticias Internacional" tvg-name="Hispan TV" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/ad/HispanTv_logo.svg" group-title="Noticias Internacional",Hispan TV
+https://live.presstv.ir/hls/hispantv_5_482/index.m3u8
+#EXTINF:-1 tvg-id="Noticias Internacional" tvg-name="Negocios TV" tvg-logo="https://media.licdn.com/dms/image/v2/C4D0BAQGyVOXbEHPXxA/company-logo_200_200/company-logo_200_200/0/1630529199728/negocios_tv_logo?e=1773273600&v=beta&t=YsyXXgWbu07P6neHku97wGgFSj6fk1KmiX8n7OZFZRo" group-title="Noticias Internacional",Negocios TV
+https://streaming013.gestec-video.com/hls/negociostv.m3u8
